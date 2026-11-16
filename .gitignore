@@ -4,6 +4,8 @@ venv311/
 __pycache__/
 .env
 *.pyc
+*.db
+data/
 .streamlit/secrets.toml
 
 
