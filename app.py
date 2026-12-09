@@ -29,6 +29,7 @@ with st.sidebar:
     - 🏷️ [Price Checker](pages/3_🏷️_Price_Checker.py)
     - 📍 [Best Price Nearby](pages/4_📍_Best_Price_Nearby.py)
     - 🧪 [Vision Lab](pages/5_🧪_Vision_Lab.py)
+    - 🧭 [Business Reality](pages/6_🧭_Business_Reality.py)
     """)
     st.divider()
     st.caption("Default Currency: **South African Rand (ZAR - R)**")
